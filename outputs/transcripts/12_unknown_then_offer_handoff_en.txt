@@ -1,0 +1,13 @@
+# 12_unknown_then_offer_handoff_en  (PASS)
+
+USER: purple monkey dishwasher
+BOT:  Sorry, I didn't understand. You can say e.g. 'book a haircut tomorrow at 3pm', 'reschedule', 'cancel', 'opening hours' or 'talk to a human'.
+      [state=IDLE intent=unknown conf=0.12]
+
+USER: zzzz qqq
+BOT:  Sorry, I didn't catch that. Would you like me to connect you with our team? (yes/no)
+      [state=OFFER_HANDOFF intent=unknown conf=0.2]
+
+USER: yes
+BOT:  I'm connecting you with a member of our team (ticket #2). They'll reply here shortly. Type 'bot' to return to me.
+      [state=HANDOFF intent=affirm conf=0.98]

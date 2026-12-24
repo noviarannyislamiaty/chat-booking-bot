@@ -1,0 +1,13 @@
+# 07_reschedule_en  (PASS)
+
+USER: I need to reschedule my appointment
+BOT:  Let's move your Hair Colour on Wed 23 Dec at 10:00 AM. What new day and time would you like?
+      [state=COLLECT intent=reschedule conf=0.92]
+
+USER: next wednesday at 9am
+BOT:  Move your Hair Colour from Wed 23 Dec at 10:00 AM to Wed 30 Dec at 9:00 AM with Sasha? (yes/no)
+      [state=CONFIRM intent=inform conf=0.95]
+
+USER: yes
+BOT:  Done! Your Hair Colour is now on Wed 30 Dec at 9:00 AM with Sasha. Ref #143.
+      [state=IDLE intent=affirm conf=0.98]

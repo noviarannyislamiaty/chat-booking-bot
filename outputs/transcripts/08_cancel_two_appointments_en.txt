@@ -1,0 +1,16 @@
+# 08_cancel_two_appointments_en  (PASS)
+
+USER: please cancel my appointment
+BOT:  Which appointment do you mean?
+      1. Pedicure - Tue 22 Dec at 11:00 AM (Dion, #144)
+      2. Facial - Thu 24 Dec at 3:00 PM (Dion, #145)
+      Reply with the number.
+      [state=SELECT_APPT intent=cancel conf=0.98]
+
+USER: 2
+BOT:  Cancel your Facial with Dion on Thu 24 Dec at 3:00 PM? (yes/no)
+      [state=CANCEL_CONFIRM intent=unknown conf=0.2]
+
+USER: yes
+BOT:  Your Facial on Thu 24 Dec at 3:00 PM has been cancelled. Hope to see you soon!
+      [state=IDLE intent=affirm conf=0.98]

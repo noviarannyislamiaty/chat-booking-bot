@@ -1,0 +1,29 @@
+# 04_closed_sunday_then_monday_en  (PASS)
+
+USER: I want a facial on sunday
+BOT:  Do you have a preferred stylist for the Facial? Sasha and Dion work that day, or say 'anyone'.
+      [state=COLLECT intent=book conf=0.92]
+
+USER: Sasha
+BOT:  We're closed on Sun 27 Dec. Opening hours: Mon-Fri 9:00 AM-7:00 PM, Sat 9:00 AM-5:00 PM, Sun closed. Which other day works?
+      [state=COLLECT intent=inform conf=0.89]
+
+USER: next monday
+BOT:  What time on Mon 28 Dec? Free start times include 11:30 AM, 1:00 PM, 4:30 PM, 6:00 PM.
+      [state=COLLECT intent=inform conf=0.94]
+
+USER: 10am
+BOT:  Mon 28 Dec at 10:00 AM isn't available with Sasha. The nearest free slots are:
+      1. Mon 28 Dec at 11:30 AM (Sasha)
+      2. Mon 28 Dec at 12:00 PM (Sasha)
+      3. Mon 28 Dec at 12:30 PM (Sasha)
+      Reply with a number or another time.
+      [state=COLLECT intent=inform conf=0.97]
+
+USER: 1
+BOT:  Please confirm: Facial with Sasha on Mon 28 Dec at 11:30 AM (60 min, $70). Shall I book it?
+      [state=CONFIRM intent=unknown conf=0.2]
+
+USER: yes
+BOT:  You're booked! Facial with Sasha on Mon 28 Dec at 11:30 AM. Booking ref #140. Reply 'reschedule' or 'cancel' anytime.
+      [state=IDLE intent=affirm conf=0.98]

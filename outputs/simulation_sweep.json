@@ -1,0 +1,137 @@
+[
+  {
+    "dialogues": 300,
+    "seed": 7,
+    "typo_rate": 0.08,
+    "offscript_rate": 0.0,
+    "diary_reset_every": 30,
+    "task_success_rate": 1.0,
+    "avg_turns_all": 3.77,
+    "avg_turns_successful": 3.77,
+    "bot_turns": 1130,
+    "fallback_turn_rate": 0.0027,
+    "handoff_offered_dialogues": 0,
+    "alternative_accepted_share": 0.3433,
+    "by_goal": {
+      "book": {
+        "n": 183,
+        "success_rate": 1.0,
+        "avg_turns": 4.75
+      },
+      "cancel": {
+        "n": 30,
+        "success_rate": 1.0,
+        "avg_turns": 2.0
+      },
+      "faq": {
+        "n": 22,
+        "success_rate": 1.0,
+        "avg_turns": 1.0
+      },
+      "handoff": {
+        "n": 15,
+        "success_rate": 1.0,
+        "avg_turns": 1.0
+      },
+      "reschedule": {
+        "n": 50,
+        "success_rate": 1.0,
+        "avg_turns": 3.28
+      }
+    },
+    "language_split": {
+      "en": 229,
+      "id": 71
+    }
+  },
+  {
+    "dialogues": 300,
+    "seed": 7,
+    "typo_rate": 0.25,
+    "offscript_rate": 0.15,
+    "diary_reset_every": 30,
+    "task_success_rate": 1.0,
+    "avg_turns_all": 4.11,
+    "avg_turns_successful": 4.11,
+    "bot_turns": 1234,
+    "fallback_turn_rate": 0.0583,
+    "handoff_offered_dialogues": 0,
+    "alternative_accepted_share": 0.32,
+    "by_goal": {
+      "book": {
+        "n": 183,
+        "success_rate": 1.0,
+        "avg_turns": 5.26
+      },
+      "cancel": {
+        "n": 36,
+        "success_rate": 1.0,
+        "avg_turns": 2.25
+      },
+      "faq": {
+        "n": 29,
+        "success_rate": 1.0,
+        "avg_turns": 1.0
+      },
+      "handoff": {
+        "n": 12,
+        "success_rate": 1.0,
+        "avg_turns": 1.0
+      },
+      "reschedule": {
+        "n": 40,
+        "success_rate": 1.0,
+        "avg_turns": 3.73
+      }
+    },
+    "language_split": {
+      "en": 243,
+      "id": 57
+    }
+  },
+  {
+    "dialogues": 300,
+    "seed": 7,
+    "typo_rate": 0.25,
+    "offscript_rate": 0.3,
+    "diary_reset_every": 30,
+    "task_success_rate": 1.0,
+    "avg_turns_all": 4.57,
+    "avg_turns_successful": 4.57,
+    "bot_turns": 1371,
+    "fallback_turn_rate": 0.1145,
+    "handoff_offered_dialogues": 1,
+    "alternative_accepted_share": 0.32,
+    "by_goal": {
+      "book": {
+        "n": 186,
+        "success_rate": 1.0,
+        "avg_turns": 5.77
+      },
+      "cancel": {
+        "n": 36,
+        "success_rate": 1.0,
+        "avg_turns": 2.36
+      },
+      "faq": {
+        "n": 22,
+        "success_rate": 1.0,
+        "avg_turns": 1.0
+      },
+      "handoff": {
+        "n": 14,
+        "success_rate": 1.0,
+        "avg_turns": 1.0
+      },
+      "reschedule": {
+        "n": 42,
+        "success_rate": 1.0,
+        "avg_turns": 4.21
+      }
+    },
+    "language_split": {
+      "en": 237,
+      "id": 63
+    }
+  }
+]

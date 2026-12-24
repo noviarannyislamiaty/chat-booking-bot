@@ -1,0 +1,798 @@
+text,intent,lang
+delete my booking,cancel,en
+cek booking saya,check_booking,id
+a manicure,inform,en
+5 pm please,inform,en
+Potong rambut harganya berapa ya,faq_prices,id
+bisa daftar warna rambut senin depan? ya,book,id
+Saya mau ganti jadwal,reschedule,id
+can i come in dec 28 at 10am,book,en
+cost of a men's cut,faq_prices,en
+i want to talk to a human,handoff,en
+ada layanan warna rambut?,faq_services,id
+Do you guys offer color,faq_services,en
+salon ini melayani apa,faq_services,id
+good evening,greet,en
+geser booking ke lusa jam 10 pagi bisa?,reschedule,id
+Saya mau komplain,handoff,id
+don't book it,deny,en
+see ya,goodbye,en
+what services are available,faq_services,en
+cost of a color,faq_prices,en
+is a men's cut expensive,faq_prices,en
+bisa pindah jadwal ke besok?,reschedule,id
+No thank you,deny,en
+pesan tempat buat facial dong,book,id
+what's the price of a haircut,faq_prices,en
+yeah,affirm,en
+pricing for blow dry,faq_prices,en
+mau pesan jadwal blow dry rabu,book,id
+just a color,inform,en
+cancel my booking for in 3 days,cancel,en
+do you have any openings today for a cut and style,book,en
+i have to cancel my pedicure with Theo,cancel,en
+need to move my appointment to another day,reschedule,en
+mau pesan jadwal facial besok,book,id
+jam operasional,faq_hours,id
+Dion on friday,inform,en
+can you do haircut,faq_services,en
+bisa daftar manikur rabu?,book,id
+Book me in for a manicure tomorrow at 3pm,book,en
+harga layanan berapa saja,faq_prices,id
+do i have anything booked wednesday,check_booking,en
+i'd love to get a hair colour next week if possible,book,en
+do you have any openings tomorrow for a beard trim,book,en
+anyone is fine,inform,en
+got any availability tomorrow?,book,en
+harga potong rambut berapa,faq_prices,id
+mau booking sama Sasha dong,book,id
+jangan kak,deny,id
+i need a pedicure with Mira,book,en
+i would like to come in for a nails,book,en
+can you cancel the haircut friday,cancel,en
+is Sasha free dec 28 at at 4 for a color,book,en
+bump my booking to at 4,reschedule,en
+hello there,greet,en
+show my appointments,check_booking,en
+do you offer balayage,faq_services,en
+can i book a manicure next monday,book,en
+bye for now,goodbye,en
+is it possible to move my blow dry with Theo,reschedule,en
+can i get an appointment next monday,book,en
+a pedicure,inform,en
+Is there a human i can talk to,handoff,en
+perfect,affirm,en
+berapa biaya warna rambut,faq_prices,id
+What time is my blow dry,check_booking,en
+yes,affirm,en
+ganti waktu potong rambut saya,reschedule,id
+3pm,inform,en
+i'd prefer wednesday 3pm,inform,en
+push my appointment to 3pm,reschedule,en
+is Sasha free the 23rd at 2:30 pm for a cut and style pls,book,en
+thank you,thanks,en
+pukul 14.00 aja,inform,id
+can you do color,faq_services,en
+definitely,affirm,en
+Is my haircut still on,check_booking,en
+terima kasih banyak kak kak,thanks,id
+do you guys offer beard trim,faq_services,en
+tolong bookingkan highlight rabu dong,book,id
+Warna rambut harganya berapa ya,faq_prices,id
+booking for color the 23rd at 9 am,book,en
+rates for color?,faq_prices,en
+blow dry ya ya,inform,id
+is my haircut still on,check_booking,en
+can you cancel the facial next monday,cancel,en
+bukan itu dong,deny,id
+how about this thursday,inform,en
+berapa biaya potong rambut,faq_prices,id
+agent please,handoff,en
+hari minggu buka?,faq_hours,id
+How much do you charge for a manicure,faq_prices,en
+confirm,affirm,en
+ya,affirm,id
+mau jadwalkan pedikur senin depan jam 11?,book,id
+need a new time for my booking,reschedule,en
+tolong cancel janji saya lusa,cancel,id
+change my booking please,reschedule,en
+"i can't make it this thursday, can we move it",reschedule,en
+i'd love to get a highlights today if possible.,book,en
+is a beard trim expensive,faq_prices,en
+i need a nails with Sasha,book,en
+Is there availability for a highlights next week,book,en
+can you do nails,faq_services,en
+hey can i grab an appointment for a hair colour,book,en
+is the salon open next monday,faq_hours,en
+can you cancel the balayage tomorrow,cancel,en
+a facial,inform,en
+not really,deny,en
+Ada rapikan jenggot nggak kak,faq_services,id
+hey can i grab an appointment for a beard trim,book,en
+facial berapa ya kak,faq_prices,id
+in 3 days,inform,en
+maunya sama Dion,inform,id
+can you fit me in dec 28,book,en
+i prefer Dion,inform,en
+tolong bookingkan pedikur senin depan,book,id
+how much do you charge for a haircut,faq_prices,en
+mau booking sama Dion dong,book,id
+halo dong,greet,id
+no preference pls,inform,en
+Switch my appointment to this thursday 5 pm,reschedule,en
+thanks pls,thanks,en
+cancel my booking for next monday,cancel,en
+yes that's correct,affirm,en
+in 3 days at 3pm,inform,en
+i would like to come in for a highlights,book,en
+Rates for men's cut?,faq_prices,en
+do you do pedicure,faq_services,en
+what time do you open next monday,faq_hours,en
+How about dec 28,inform,en
+do i have anything booked today.,check_booking,en
+mau booking sama Mira dong,book,id
+i'll take at 4,inform,en
+bisa pindah jadwal ke rabu?,reschedule,id
+bisa pindah jadwal ke sabtu?,reschedule,id
+hey can i grab an appointment for a highlights,book,en
+tolong bookingkan potong rambut sabtu,book,id
+"something came up, can we reschedule to the 23rd",reschedule,en
+catch you later,goodbye,en
+hari ini saja?,inform,id
+saya mau ganti hari booking,reschedule,id
+schedule a hair colour for me,book,en
+the 23rd at 11:30,inform,en
+jam 4 sore aja,inform,id
+Forget it,deny,en
+looking to book a manicure sometime in 3 days,book,en
+tolong mundurkan janji saya ke jam 3 sore dong,reschedule,id
+booking saya jam berapa ya,check_booking,id
+What time is my balayage,check_booking,en
+hello velvet comb,greet,en
+this thursday at 10am,inform,en
+sama Sasha,inform,id
+is there parking,faq_location,en
+tolong cek jadwal saya,check_booking,id
+ada slot kosong hari ini?,book,id
+What slots are open tomorrow for a nails,book,en
+i want to book a beard trim,book,en
+ada layanan potong rambut?,faq_services,id
+how about in 3 days,inform,en
+what slots are open next week for a pedicure,book,en
+Ada jadwal kosong buat cukur?,book,id
+Speak to the front desk,handoff,en
+pesan tempat buat rapikan jenggot dong,book,id
+salonnya di daerah mana,faq_location,id
+That's not right,deny,en
+mau batalin booking,cancel,id
+Did my booking go through,check_booking,en
+i'd like to speak with a person!,handoff,en
+bisa daftar manikur hari ini?,book,id
+cancel my appointment,cancel,en
+can i get an appointment this thursday,book,en
+hours of operation,faq_hours,en
+sudah itu saja,goodbye,id
+remove my booking,cancel,en
+switch my appointment to next monday noon,reschedule,en
+when do you close today,faq_hours,en
+bisa manikur nggak,faq_services,id
+when do you close next week,faq_hours,en
+undur jadwal saya ke rabu,reschedule,id
+hey,greet,en
+bump my booking to 11:30,reschedule,en
+hari ini buka nggak,faq_hours,id
+Tolong jadwalkan cukur untuk saya,book,id
+how much do you charge for a balayage,faq_prices,en
+could i shift my booking to next monday,reschedule,en
+until what time are you open on saturday,faq_hours,en
+I'd prefer in 3 days at 4,inform,en
+are you open friday,faq_hours,en
+where is your shop :),faq_location,en
+besok saja,inform,id
+what time do you open next week,faq_hours,en
+i have to cancel my manicure with Sasha,cancel,en
+is Sasha free the 23rd at 11:30 for a haircut,book,en
+Cat rambut berapa ya kak,faq_prices,id
+How much is a manicure,faq_prices,en
+Do you do beard trim,faq_services,en
+how expensive is a nails,faq_prices,en
+is the salon open this thursday,faq_hours,en
+can i cancel my beard trim!,cancel,en
+wednesday at noon,inform,en
+senin depan bisa,inform,id
+tolong bookingkan blow dry senin depan,book,id
+how about next monday?,inform,en
+i'd like to switch the time of my appointment,reschedule,en
+move my nails to friday,reschedule,en
+yes please,affirm,en
+harga highlight berapa,faq_prices,id
+confirm my appointment time,check_booking,en
+What's the price of a facial,faq_prices,en
+mau ngobrol sama admin,handoff,id
+ganti waktu pedikur saya,reschedule,id
+manikur berapa ya kak,faq_prices,id
+what time is my haircut,check_booking,en
+"nggak jadi datang, batalkan ya?",cancel,id
+Do you guys offer blow dry,faq_services,en
+layanan apa saja yang ada kak,faq_services,id
+can i come in next week at 10am,book,en
+harga rapikan jenggot berapa,faq_prices,id
+Sure thing,affirm,en
+what's my booking,check_booking,en
+"no, cancel that",deny,en
+permisi,greet,id
+jam 11 aja,inform,id
+absolutely?,affirm,en
+Booking for manicure today at 4,book,en
+what services do you offer,faq_services,en
+bisa booking pedikur senin depan jam 10 pagi?,book,id
+i'd love to get a haircut wednesday if possible,book,en
+bisa rapikan jenggot nggak,faq_services,id
+how expensive is a hair colour,faq_prices,en
+ada slot kosong hari jumat?,book,id
+Do you offer haircut,faq_services,en
+What time is my nails,check_booking,en
+Theo if possible,inform,en
+how about saturday,inform,en
+i'd love to get a manicure friday if possible,book,en
+book me in for a color next week at 2:30 pm!,book,en
+can i book a hair colour today,book,en
+mau pesan jadwal manikur besok,book,id
+oke,affirm,id
+Rabu buka nggak,faq_hours,id
+i want to book a highlights,book,en
+looking to book a pedicure sometime in 3 days,book,en
+i'll take at 9 am,inform,en
+i have a complaint.,handoff,en
+undur jadwal saya ke sabtu,reschedule,id
+Salon buka hari apa saja,faq_hours,id
+cost of a manicure,faq_prices,en
+Go ahead,affirm,en
+Are you open late,faq_hours,en
+what are the salon hours?,faq_hours,en
+Kalau sabtu gimana,inform,id
+correct,affirm,en
+aku mau facial hari jumat kak,book,id
+how much does a manicure cost,faq_prices,en
+is Theo free tomorrow at 11:30 for a hair colour,book,en
+i would like to come in for a men's cut?,book,en
+jam 10 pagi aja,inform,id
+cancel the appointment with Dion,cancel,en
+is Sasha free in 3 days at noon for a manicure,book,en
+is there availability for a blow dry wednesday,book,en
+can i come in wednesday at 2:30 pm,book,en
+do you guys offer balayage,faq_services,en
+move my nails to this thursday :),reschedule,en
+mau jadwalkan manikur rabu jam 11,book,id
+friday,inform,en
+ada highlight nggak kak,faq_services,id
+Tolong mundurkan janji saya ke jam 3 sore,reschedule,id
+do i have anything booked in 3 days :),check_booking,en
+salah,deny,id
+ada layanan facial??,faq_services,id
+Change my appointment to next week at 10am,reschedule,en
+appreciate it,thanks,en
+what slots are open wednesday for a haircut,book,en
+Do you guys offer men's cut,faq_services,en
+rabu saja,inform,id
+i'd prefer tomorrow noon,inform,en
+what time do you open,faq_hours,en
+do you do beard trim,faq_services,en
+Can you fit me in next week,book,en
+minta nomor admin,handoff,id
+daftar harga dong ya,faq_prices,id
+is a balayage expensive,faq_prices,en
+aku mau highlight sabtu ya,book,id
+I want to book a blow dry,book,en
+bisa bicara dengan staf?,handoff,id
+nah pls,deny,en
+at 4,inform,en
+cancel my booking for this thursday,cancel,en
+tolong cancel janji saya hari ini,cancel,id
+tutup jam berapa,faq_hours,id
+ty.,thanks,en
+postpone my appointment,reschedule,en
+sounds good,affirm,en
+maunya sama Theo kak,inform,id
+bisa warna rambut nggak,faq_services,id
+i'd prefer next week 3pm,inform,en
+looking to book a facial sometime dec 28?,book,en
+any stylist,inform,en
+looking to book a pedicure sometime this thursday.,book,en
+i need a men's cut with Theo,book,en
+saya mau batal,cancel,id
+in 3 days around noon,inform,en
+Sasha please,inform,en
+is my beard trim still on,check_booking,en
+a men's cut,inform,en
+No,deny,en
+i would like to come in for a blow dry,book,en
+change my appointment to the 23rd at 11:30,reschedule,en
+I want to make a booking,book,en
+reschedule janji saya ya,reschedule,id
+when are you open,faq_hours,en
+Ada pedikur nggak kak,faq_services,id
+i want to book a facial,book,en
+book me in for a beard trim next monday at 2:30 pm,book,en
+ada layanan cukur?,faq_services,id
+set me up with Mira for a beard trim,book,en
+no way,deny,en
+Sabtu buka nggak,faq_hours,id
+yup,affirm,en
+batalin blow dry saya,cancel,id
+Schedule a manicure for me,book,en
+pesan tempat buat potong rambut dong,book,id
+schedule a hair colour for me pls,book,en
+do you offer color :),faq_services,en
+bump my booking to 2:30 pm,reschedule,en
+When do you close tomorrow,faq_hours,en
+what time is my beard trim,check_booking,en
+on dec 28?,inform,en
+boleh,affirm,id
+switch my appointment to today 3pm,reschedule,en
+this thursday around at 4,inform,en
+any openings the 23rd?,book,en
+can someone from the team contact me,handoff,en
+i need a balayage with Mira,book,en
+how expensive is a men's cut,faq_prices,en
+cancel the appointment with Theo,cancel,en
+do you have any openings in 3 days for a pedicure,book,en
+any openings this thursday?,book,en
+got any availability saturday?,book,en
+saturday around at 4,inform,en
+halo kak,greet,id
+jam berapa salon tutup ya,faq_hours,id
+blow dry berapa ya kak,faq_prices,id
+Ada jadwal kosong buat highlight?,book,id
+selamat siang,greet,id
+can i book a cut and style saturday,book,en
+not that,deny,en
+i'd like to cancel my reservation,cancel,en
+no thanks pls,deny,en
+lusa saja,inform,id
+i want to book a manicure,book,en
+a nails,inform,en
+can you do cut and style,faq_services,en
+next week,inform,en
+tolong jadwalkan blow dry untuk saya,book,id
+booking saya dibatalkan aja,cancel,id
+Is a beard trim expensive,faq_prices,en
+Thanks a lot,thanks,en
+remove my appointment please,cancel,en
+looking to book a facial sometime in 3 days,book,en
+booking saya sudah masuk belum,check_booking,id
+besok buka nggak,faq_hours,id
+Ada jadwal kosong buat cat rambut?,book,id
+berapa biaya warna rambut dong,faq_prices,id
+got any availability dec 28?,book,en
+do you guys offer haircut,faq_services,en
+do you offer blow dry,faq_services,en
+i'd prefer wednesday 10am,inform,en
+Dion on this thursday,inform,en
+pedikur harganya berapa ya,faq_prices,id
+is it possible to move my blow dry with Mira,reschedule,en
+Sasha on in 3 days,inform,en
+much appreciated,thanks,en
+can i speak to a real person,handoff,en
+I want to schedule an appointment with sasha,book,en
+price list please,faq_prices,en
+cukur harganya berapa ya,faq_prices,id
+sama Theo kak,inform,id
+makasih,thanks,id
+What bookings do i have,check_booking,en
+do you have a price list,faq_prices,en
+what's the price of a beard trim,faq_prices,en
+tidak usah,deny,id
+Ganti waktu warna rambut saya,reschedule,id
+what's the price of a balayage,faq_prices,en
+i prefer Sasha,inform,en
+Set me up with theo for a hair colour,book,en
+tomorrow,inform,en
+ada blow dry nggak kak,faq_services,id
+batalin rapikan jenggot saya,cancel,id
+rates for highlights?,faq_prices,en
+booking for haircut in 3 days at 9 am,book,en
+"i won't be able to come, cancel it",cancel,en
+tolong jadwalkan potong rambut untuk saya,book,id
+i need a beard trim with Dion,book,en
+berapa biaya rapikan jenggot,faq_prices,id
+Bisa reservasi untuk hari ini?,book,id
+sama Mira,inform,id
+is the salon open today,faq_hours,en
+tomorrow at 2:30 pm,inform,en
+talk later,goodbye,en
+heya,greet,en
+what can i book!,faq_services,en
+rapikan jenggot ya,inform,id
+how much is a balayage,faq_prices,en
+i want to book a facial pls,book,en
+any openings in 3 days?,book,en
+buka jam berapa ya,faq_hours,id
+a hair colour pls,inform,en
+tanggal 24 buka nggak,faq_hours,id
+schedule a beard trim for me,book,en
+got any availability wednesday?,book,en
+in 3 days would be great,inform,en
+what is your address,faq_location,en
+bisa daftar blow dry senin depan?,book,id
+can i come in saturday at 11:30,book,en
+Ya betul,affirm,id
+thanks ya,thanks,id
+undur jadwal saya ke hari ini,reschedule,id
+that's right,affirm,en
+ada jadwal kosong buat warna rambut?,book,id
+mau jadwalkan cukur rabu jam 10 pagi,book,id
+next monday at at 9 am,inform,en
+mau booking sama Theo dong,book,id
+push my appointment to 10am,reschedule,en
+any openings dec 28?,book,en
+Book me in for a highlights today at at 9 am,book,en
+Pricing for pedicure,faq_prices,en
+switch my appointment to today 10am!,reschedule,en
+what slots are open next monday for a highlights,book,en
+i'd prefer dec 28 noon,inform,en
+i want to schedule an appointment with Sasha,book,en
+Where can i find you,faq_location,en
+i'll take noon pls,inform,en
+Saturday around 10am,inform,en
+thx,thanks,en
+are you open on sunday,faq_hours,en
+thank you so much,thanks,en
+mau jadwalkan potong rambut rabu jam 10 pagi,book,id
+sama Theo,inform,id
+mau pesan jadwal manikur hari jumat,book,id
+change my appointment to tomorrow at 11:30,reschedule,en
+works for me,affirm,en
+kalau tanggal 24 gimana,inform,id
+Book me in for a haircut in 3 days at 2:30 pm,book,en
+i need to cancel my booking,cancel,en
+cost of a highlights pls,faq_prices,en
+The 23rd around noon,inform,en
+saya mau ngobrol sama orang,handoff,id
+Dion if possible,inform,en
+ganti waktu rapikan jenggot saya,reschedule,id
+jadwal saya bisa dipindah?,reschedule,id
+goodbye,goodbye,en
+Theo on friday,inform,en
+can i come in in 3 days at 2:30 pm,book,en
+can you fit me in this thursday,book,en
+Dion on wednesday,inform,en
+can you fit me in in 3 days,book,en
+What time do you open tomorrow,faq_hours,en
+Just a manicure,inform,en
+on friday,inform,en
+bisa pindah jadwal ke senin depan?,reschedule,id
+saya ingin buat janji,book,id
+can i cancel my hair colour,cancel,en
+can you cancel the beard trim saturday,cancel,en
+have a good day.,goodbye,en
+push my appointment to noon,reschedule,en
+berapa biaya pedikur,faq_prices,id
+Sasha if possible,inform,en
+noon,inform,en
+selamat pagi,greet,id
+bisa daftar blow dry sabtu?,book,id
+besok bisa,inform,id
+do i have a booking,check_booking,en
+noon please,inform,en
+how much is a nails,faq_prices,en
+change my appointment to this thursday at noon,reschedule,en
+"something came up, can we reschedule to tomorrow",reschedule,en
+i prefer Dion pls,inform,en
+ada slot kosong senin depan?,book,id
+harga pedikur berapa,faq_prices,id
+"i can't make it in 3 days, can we move it",reschedule,en
+Could i shift my booking to saturday,reschedule,en
+remind me when my appointment is,check_booking,en
+how expensive is a haircut,faq_prices,en
+Tolong cancel janji saya hari jumat,cancel,id
+can i come in next week at 2:30 pm,book,en
+Bye,goodbye,en
+which street are you on,faq_location,en
+Can i book a blow dry in 3 days,book,en
+can i cancel my pedicure,cancel,en
+Switch my appointment to in 3 days noon,reschedule,en
+is it possible to move my beard trim with Theo?,reschedule,en
+not quite,deny,en
+Is my beard trim still on,check_booking,en
+booking for beard trim today 10am!,book,en
+Are you open tomorrow,faq_hours,en
+tolong hubungkan ke petugas,handoff,id
+On the 23rd,inform,en
+maunya sama Theo,inform,id
+lihat reservasi saya,check_booking,id
+just a manicure,inform,en
+i don't need my appointment anymore :),cancel,en
+Got any availability friday?,book,en
+can i book a cut and style next week,book,en
+what time is my color,check_booking,en
+on dec 28.,inform,en
+i need to reschedule my appointment?,reschedule,en
+ada jadwal kosong buat pedikur?,book,id
+do you have any openings this thursday for a cut and style,book,en
+sampai jumpa,goodbye,id
+sabtu bisa,inform,id
+is it possible to move my cut and style with Dion,reschedule,en
+is it possible to move my facial with Dion,reschedule,en
+bebas,inform,id
+set me up with Sasha for a facial,book,en
+cancel ya kak,cancel,id
+Ada slot kosong lusa?,book,id
+next week around 3pm,inform,en
+maybe 5 pm?,inform,en
+can i get an appointment in 3 days,book,en
+nggak,deny,id
+how much does a color cost,faq_prices,en
+batalin pedikur saya,cancel,id
+hi,greet,en
+harga warna rambut berapa,faq_prices,id
+cancel the appointment with Mira,cancel,en
+When do you close friday,faq_hours,en
+maybe 2:30 pm?,inform,en
+i need a human,handoff,en
+oke dadah,goodbye,id
+iya benar dong,affirm,id
+hey can i grab an appointment for a color,book,en
+looking to book a balayage sometime friday,book,en
+ganti waktu cat rambut saya?,reschedule,id
+need to get my hair done wednesday,book,en
+what do you guys do,faq_services,en
+set me up with Dion for a men's cut,book,en
+My appointments please,check_booking,en
+Mira if possible,inform,en
+oke lanjutkan,affirm,id
+is my color still on pls,check_booking,en
+push my appointment to 2:30 pm pls,reschedule,en
+batalin warna rambut saya dong,cancel,id
+What's the address,faq_location,en
+is pedicure something you do!,faq_services,en
+pesan tempat buat cukur dong,book,id
+tidak,deny,id
+is cut and style something you do,faq_services,en
+bisa booking potong rambut senin depan jam 4 sore?,book,id
+is the salon open in 3 days,faq_hours,en
+set me up with Sasha for a pedicure,book,en
+how do i find the place,faq_location,en
+can i book a hair colour in 3 days,book,en
+tolong mundurkan janji saya ke jam 4 sore,reschedule,id
+can i get an appointment today,book,en
+is there availability for a manicure saturday,book,en
+Right,affirm,en
+Bener,affirm,id
+can i cancel my balayage,cancel,en
+Geser booking ke senin depan jam 3 sore bisa?,reschedule,id
+i'm cancelling my appointment,cancel,en
+bisa booking facial sabtu jam 11?,book,id
+"Great, thank you",thanks,en
+Bisa booking warna rambut besok pukul 14.00?,book,id
+do you do nails!,faq_services,en
+i want to schedule an appointment with Mira,book,en
+Transfer me to customer service,handoff,en
+when do you close tomorrow,faq_hours,en
+cost of a beard trim,faq_prices,en
+let me talk to someone,handoff,en
+can you do men's cut,faq_services,en
+are you open dec 28,faq_hours,en
+Change my appointment to saturday at 11:30,reschedule,en
+is it possible to move my nails with Sasha,reschedule,en
+hey can i grab an appointment for a balayage,book,en
+nope!,deny,en
+yep,affirm,en
+how much do you charge for a highlights,faq_prices,en
+can you fit me in saturday,book,en
+How expensive is a haircut,faq_prices,en
+layanannya apa aja ya,faq_services,id
+makasih kak,thanks,id
+switch my appointment to in 3 days noon,reschedule,en
+what appointments do i have coming up,check_booking,en
+aku mau facial hari ini,book,id
+is a color expensive,faq_prices,en
+11:30 please,inform,en
+is there availability for a pedicure wednesday,book,en
+is pedicure something you do,faq_services,en
+do you have any openings in 3 days for a color,book,en
+Do you do highlights,faq_services,en
+i want to schedule an appointment with Theo,book,en
+aku mau manikur lusa,book,id
+Schedule a highlights for me,book,en
+Bisa reservasi untuk tanggal 24?,book,id
+"i can't make it tomorrow, can we move it",reschedule,en
+How much is a hair colour,faq_prices,en
+service menu,faq_services,en
+Salonnya letaknya dimana,faq_location,id
+Bisa reservasi untuk besok?,book,id
+Hello,greet,en
+move my beard trim to next monday,reschedule,en
+tolong mundurkan janji saya ke pukul 14.00,reschedule,id
+aku mau potong rambut besok,book,id
+thanks for your help,thanks,en
+Do i have anything booked next week,check_booking,en
+undur jadwal saya ke besok,reschedule,id
+bisa booking potong rambut senin depan jam 10 pagi? ya,book,id
+hari ini bisa,inform,id
+Bisa daftar warna rambut besok?,book,id
+is a hair colour expensive,faq_prices,en
+i need a cut and style with Mira,book,en
+iya,affirm,id
+hiya,greet,en
+can i get an appointment dec 28,book,en
+on next monday,inform,en
+Can you fit me in this thursday,book,en
+Theo please,inform,en
+could i shift my booking to today,reschedule,en
+do you offer beard trim,faq_services,en
+tolong mundurkan janji saya ke jam 11 kak,reschedule,id
+good morning,greet,en
+ada slot kosong sabtu?,book,id
+never mind,deny,en
+i have to cancel my haircut with Sasha,cancel,en
+cancel my booking for tomorrow,cancel,en
+i have to cancel my facial with Theo,cancel,en
+blow dry harganya berapa ya,faq_prices,id
+assalamualaikum,greet,id
+maybe 3pm? :),inform,en
+booking for cut and style today noon,book,en
+any openings saturday??,book,en
+good afternoon :),greet,en
+mau pesan jadwal warna rambut sabtu,book,id
+Geser booking ke lusa jam 11 bisa?,reschedule,id
+i would like to come in for a haircut,book,en
+ada layanan facial?,faq_services,id
+move my highlights to dec 28,reschedule,en
+any openings next monday? pls,book,en
+enggak,deny,id
+See you,goodbye,en
+ok bye,goodbye,en
+do you offer color,faq_services,en
+ganti waktu cat rambut saya,reschedule,id
+when do you close the 23rd,faq_hours,en
+call off my appointment,cancel,en
+the 23rd would be great,inform,en
+i'll take 11:30,inform,en
+cost of a color!,faq_prices,en
+blow dry ya,inform,id
+show me the prices,faq_prices,en
+rapikan jenggot berapa ya kak,faq_prices,id
+Reschedule please,reschedule,en
+3pm please,inform,en
+Next week,inform,en
+mau jadwalkan warna rambut hari jumat jam 10 pagi,book,id
+bisa reservasi untuk rabu?,book,id
+Facial berapa ya kak,faq_prices,id
+book me in for a hair colour wednesday at 5 pm,book,en
+2:30 pm,inform,en
+what slots are open dec 28 for a haircut,book,en
+Dion on saturday,inform,en
+directions please,faq_location,en
+can i cancel my facial,cancel,en
+"great, yes",affirm,en
+tomorrow would be great,inform,en
+reservasi saya sudah ada?,check_booking,id
+i want a different time for my appointment,reschedule,en
+berapa biaya blow dry,faq_prices,id
+senin depan saja,inform,id
+Jam 4 sore aja,inform,id
+at 4 please,inform,en
+warna rambut ya,inform,id
+kalau rabu gimana,inform,id
+mau pesan jadwal highlight sabtu,book,id
+please cancel it,cancel,en
+are you open next monday,faq_hours,en
+kalau besok gimana,inform,id
+batalin cat rambut saya,cancel,id
+push my appointment to 2:30 pm,reschedule,en
+i have to cancel my balayage with Dion,cancel,en
+Move my cut and style to today,reschedule,en
+tolong cancel janji saya hari jumat,cancel,id
+Itu aja kak,goodbye,id
+setuju,affirm,id
+lusa bisa,inform,id
+rabu bisa,inform,id
+how much is a men's cut :),faq_prices,en
+what time do you open tomorrow,faq_hours,en
+can you cancel the facial next week,cancel,en
+nggak usah,deny,id
+Tomorrow would be great,inform,en
+change my appointment to today at 5 pm,reschedule,en
+Need to get my hair done in 3 days,book,en
+bisa reservasi untuk besok?,book,id
+can you do balayage,faq_services,en
+what treatments do you have,faq_services,en
+i'd love to get a haircut dec 28 if possible,book,en
+i'll take 2:30 pm,inform,en
+today,inform,en
+booking for pedicure saturday 5 pm,book,en
+need to get my hair done friday,book,en
+Lanjut,affirm,id
+Schedule a facial for me,book,en
+can you cancel the blow dry tomorrow :),cancel,en
+need to get my hair done this thursday,book,en
+set me up with Mira for a cut and style,book,en
+manikur ya,inform,id
+What slots are open the 23rd for a balayage,book,en
+i have to cancel my nails with Dion,cancel,en
+bump my booking to 2:30 pm!,reschedule,en
+ada slot kosong lusa?,book,id
+How much will it be,faq_prices,en
+how much is a balayage :),faq_prices,en
+bisa booking pedikur besok jam 3 sore?,book,id
+Alamat salon dimana,faq_location,id
+pricing for color,faq_prices,en
+What are your prices,faq_prices,en
+I'd love to get a pedicure saturday if possible,book,en
+can i change my appointment time,reschedule,en
+ganti waktu booking saya,reschedule,id
+Maunya sama sasha,inform,id
+what time do you close,faq_hours,en
+rates for nails?,faq_prices,en
+can you check my booking,check_booking,en
+saya ada janji jam berapa,check_booking,id
+Hari jumat saja,inform,id
+Awesome thanks,thanks,en
+hi team,greet,en
+Rapikan jenggot ya,inform,id
+how much do you charge for a men's cut,faq_prices,en
+10am please,inform,en
+siapa saja boleh,inform,id
+"something came up, can we reschedule to friday",reschedule,en
+geser booking ke sabtu jam 11 bisa?,reschedule,id
+bump my booking to at 9 am,reschedule,en
+5 pm please?,inform,en
+bump my booking to at 4 please,reschedule,en
+gak jadi,deny,id
+ada tempat parkir?,faq_location,id
+Aku mau rapikan jenggot hari ini,book,id
+geser booking ke hari jumat pukul 14.00 bisa?,reschedule,id
+is there availability for a men's cut the 23rd,book,en
+Is my manicure still on,check_booking,en
+is there availability for a haircut next week.,book,en
+later!,goodbye,en
+do you open on weekends,faq_hours,en
+"something came up, can we reschedule to today",reschedule,en
+"something came up, can we reschedule to in 3 days",reschedule,en
+"this bot is not helping, get me a person",handoff,en
+Mau booking sama mira dong,book,id
+mau jadwalkan manikur besok pukul 14.00,book,id
+how do i get to the salon,faq_location,en
+pricing for facial please,faq_prices,en
+do i have anything booked this thursday,check_booking,en
+that's incorrect,deny,en
+how much do you charge for a blow dry,faq_prices,en
+is Mira free the 23rd at 5 pm for a color,book,en
+Can i cancel my highlights,cancel,en
+do i have anything booked tomorrow,check_booking,en
+that works,affirm,en
+Move my haircut to in 3 days,reschedule,en
+Undur jadwal saya ke lusa,reschedule,id
+i prefer Dion please,inform,en
+tolong bookingkan highlight rabu,book,id
+i want to cancel,cancel,en
+geser booking ke senin depan jam 11 bisa?,reschedule,id
+cancel the appointment with Sasha,cancel,en
+How much does a hair colour cost,faq_prices,en
+tolong jadwalkan facial untuk saya,book,id
+bisa cukur nggak,faq_services,id
+Is men's cut something you do,faq_services,en
+get me an operator,handoff,en
+cancel my booking for saturday,cancel,en
+batalin cat rambut saya?,cancel,id
+could i shift my booking to wednesday,reschedule,en
+ada facial nggak kak,faq_services,id
+is facial something you do,faq_services,en
+tolong bookingkan facial lusa,book,id
+"nothing else, bye",goodbye,en
+do you do men's cut,faq_services,en
+mau bicara dengan admin,handoff,id
+bisa pindah jadwal ke besok? dong,reschedule,id
+do you have any openings in 3 days for a highlights,book,en
+ada jadwal kosong buat blow dry?,book,id
+Selamat sore,greet,id
+rates for beard trim?,faq_prices,en
+"hi, is this the salon",greet,en
+what time do you open saturday,faq_hours,en
+what time do you open in 3 days,faq_hours,en
+where are you located,faq_location,en
+pricing for hair colour,faq_prices,en
+"i can't make it wednesday, can we move it",reschedule,en
+At 9 am,inform,en
+Kalau hari jumat gimana,inform,id

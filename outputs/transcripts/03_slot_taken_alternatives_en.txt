@@ -1,0 +1,17 @@
+# 03_slot_taken_alternatives_en  (PASS)
+
+USER: book a cut and style with Mira tomorrow at 3pm
+BOT:  Tue 22 Dec at 3:00 PM isn't available with Mira. The nearest free slots are:
+      1. Tue 22 Dec at 1:30 PM (Mira)
+      2. Tue 22 Dec at 2:00 PM (Mira)
+      3. Tue 22 Dec at 2:30 PM (Mira)
+      Reply with a number or another time.
+      [state=COLLECT intent=book conf=0.54]
+
+USER: 2
+BOT:  Please confirm: Cut & Style with Mira on Tue 22 Dec at 2:00 PM (60 min, $55). Shall I book it?
+      [state=CONFIRM intent=unknown conf=0.2]
+
+USER: yes
+BOT:  You're booked! Cut & Style with Mira on Tue 22 Dec at 2:00 PM. Booking ref #139. Reply 'reschedule' or 'cancel' anytime.
+      [state=IDLE intent=affirm conf=0.98]

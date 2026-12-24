@@ -1,0 +1,17 @@
+# 14_faq_only_en  (PASS)
+
+USER: what are your opening hours?
+BOT:  Our opening hours: Mon-Fri 9:00 AM-7:00 PM, Sat 9:00 AM-5:00 PM, Sun closed.
+      [state=IDLE intent=faq_hours conf=0.59]
+
+USER: where are you located?
+BOT:  We're at 12 Juniper Lane, Harbor District (fictional address). Street parking is available nearby.
+      [state=IDLE intent=faq_location conf=0.94]
+
+USER: thanks
+BOT:  You're welcome!
+      [state=IDLE intent=thanks conf=0.99]
+
+USER: bye
+BOT:  Goodbye, have a lovely day!
+      [state=IDLE intent=goodbye conf=0.98]

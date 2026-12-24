@@ -1,0 +1,13 @@
+# 11_reschedule_id  (PASS)
+
+USER: saya mau ganti jadwal
+BOT:  Kita pindahkan Manikur Anda pada Kamis, 24 Des 2026 pukul 13.00. Mau diganti ke hari dan jam berapa?
+      [state=COLLECT intent=reschedule conf=0.87]
+
+USER: jumat depan jam 10 pagi
+BOT:  Pindahkan Manikur dari Kamis, 24 Des 2026 pukul 13.00 ke Jumat, 1 Jan 2027 pukul 10.00 dengan Dion? (ya/tidak)
+      [state=CONFIRM intent=inform conf=0.85]
+
+USER: iya
+BOT:  Selesai! Manikur Anda sekarang pada Jumat, 1 Jan 2027 pukul 10.00 dengan Dion. Nomor #147.
+      [state=IDLE intent=affirm conf=0.92]

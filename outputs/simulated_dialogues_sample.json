@@ -1,0 +1,1153 @@
+[
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "id",
+      "service": "cut_style",
+      "stylist": "sasha",
+      "date": "2026-12-23",
+      "time": "17:30:00",
+      "upfront": [
+        "service",
+        "date",
+        "time"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 3,
+    "transcript": [
+      {
+        "user": "aku mau bokoing potong rambut hari rabu pukul 17.30",
+        "bot": "Ada stylist pilihan untuk Potong & Tata Rambut? Yang bisa: Mira, Theo dan Sasha, atau jawab 'siapa saja'.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "Sasha",
+        "bot": "Mohon konfirmasi: Potong & Tata Rambut dengan Sasha pada Rabu, 23 Des 2026 pukul 17.30 (60 menit, $55). Saya booking sekarang?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "ya",
+        "bot": "Berhasil! Potong & Tata Rambut dengan Sasha pada Rabu, 23 Des 2026 pukul 17.30. Nomor booking #137. Balas 'ganti jadwal' atau 'batal' kapan saja.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "en",
+      "service": "cut_style",
+      "stylist": null,
+      "date": "2026-12-25",
+      "time": "09:30:00",
+      "upfront": [
+        "service",
+        "stylist"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 6,
+    "transcript": [
+      {
+        "user": "can i book trim",
+        "bot": "Do you have a preferred stylist for the Cut & Style? Mira, Theo and Sasha can do it, or say 'anyone'.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "anyone",
+        "bot": "What day would suit you? You can say things like 'tomorrow' or 'next Friday'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "25 dec",
+        "bot": "What time on Fri 25 Dec? Free start times include 9:00 AM, 12:00 PM, 3:00 PM, 6:00 PM.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "9:30 am",
+        "bot": "Please confirm: Cut & Style with Mira on Fri 25 Dec at 9:30 AM (60 min, $55). Shall I book it?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "what?",
+        "bot": "Please reply yes or no.",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "yes",
+        "bot": "You're booked! Cut & Style with Mira on Fri 25 Dec at 9:30 AM. Booking ref #138. Reply 'reschedule' or 'cancel' anytime.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "en",
+      "service": "manicure",
+      "stylist": null,
+      "date": "2026-12-29",
+      "time": "18:00:00",
+      "upfront": [
+        "service",
+        "stylist",
+        "date"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 4,
+    "transcript": [
+      {
+        "user": "book me in for manicure 29/12",
+        "bot": "Do you have a preferred stylist for the Manicure? Dion work that day, or say 'anyone'.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "anyone is fine",
+        "bot": "What time on Tue 29 Dec? Free start times include 9:00 AM, 12:00 PM, 3:00 PM, 6:00 PM.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "6 pm",
+        "bot": "Please confirm: Manicure with Dion on Tue 29 Dec at 6:00 PM (45 min, $28). Shall I book it?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "yes",
+        "bot": "You're booked! Manicure with Dion on Tue 29 Dec at 6:00 PM. Booking ref #139. Reply 'reschedule' or 'cancel' anytime.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "en",
+      "service": "manicure",
+      "stylist": "dion",
+      "date": "2026-12-24",
+      "time": "16:30:00",
+      "upfront": [
+        "time"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 5,
+    "transcript": [
+      {
+        "user": "book me in for 4:30 pm",
+        "bot": "Which service would you like? For example: Cut & Style, Men's Cut, Hair Colour, Manicure, Facial.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "mani",
+        "bot": "Do you have a preferred stylist for the Manicure? Dion can do it, or say 'anyone'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "sorry, my phone died",
+        "bot": "Sorry, I didn't understand.\nWhat day would suit you? You can say things like 'tomorrow' or 'next Friday'.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "dec 24",
+        "bot": "Please confirm: Manicure with Dion on Thu 24 Dec at 4:30 PM (45 min, $28). Shall I book it?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "yes",
+        "bot": "You're booked! Manicure with Dion on Thu 24 Dec at 4:30 PM. Booking ref #140. Reply 'reschedule' or 'cancel' anytime.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "en",
+      "service": "highlights",
+      "stylist": "mira",
+      "date": "2026-12-31",
+      "time": "16:00:00",
+      "upfront": [
+        "stylist",
+        "time"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 7,
+    "transcript": [
+      {
+        "user": "i'd like to book with Mira 4 pm",
+        "bot": "Which service would you like? For example: Cut & Style, Men's Cut, Hair Colour, Manicure, Facial.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "sorry, my phone died",
+        "bot": "Sorry, I didn't understand.\nWhich service would you like? For example: Cut & Style, Men's Cut, Hair Colour, Manicure, Facial.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "highlights",
+        "bot": "What day would suit you? You can say things like 'tomorrow' or 'next Friday'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "31/12",
+        "bot": "Thu 31 Dec at 4:00 PM isn't available with Mira. The nearest free slots are:\n1. Thu 31 Dec at 11:30 AM (Mira)\n2. Thu 31 Dec at 12:00 PM (Mira)\n3. Fri 1 Jan at 2:30 PM (Mira)\nReply with a number or another time.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "is it raining there?",
+        "bot": "Please reply with 1-3 or another time.\n1. Thu 31 Dec at 11:30 AM (Mira)\n2. Thu 31 Dec at 12:00 PM (Mira)\n3. Fri 1 Jan at 2:30 PM (Mira)",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "the first one",
+        "bot": "Please confirm: Highlights with Mira on Thu 31 Dec at 11:30 AM (150 min, $150). Shall I book it?",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "yes",
+        "bot": "You're booked! Highlights with Mira on Thu 31 Dec at 11:30 AM. Booking ref #141. Reply 'reschedule' or 'cancel' anytime.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "faq",
+      "lang": "en",
+      "service": "beard_trim",
+      "stylist": null,
+      "date": null,
+      "time": null,
+      "upfront": [],
+      "faq": "faq_prices",
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 1,
+    "transcript": [
+      {
+        "user": "how much is a beard trim",
+        "bot": "Beard Trim costs $20 and takes about 30 minutes.",
+        "state": "IDLE",
+        "intent": "faq_prices"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "reschedule",
+      "lang": "en",
+      "service": "colour",
+      "stylist": "mira",
+      "date": "2026-12-24",
+      "time": "10:00:00",
+      "upfront": [],
+      "faq": null,
+      "appt_id": 142
+    },
+    "success": true,
+    "turns": 5,
+    "transcript": [
+      {
+        "user": "i need to reschedule my appointment",
+        "bot": "Let's move your Hair Colour on Fri 1 Jan at 9:00 AM. What new day and time would you like?",
+        "state": "COLLECT",
+        "intent": "reschedule"
+      },
+      {
+        "user": "is it raining there?",
+        "bot": "Sorry, I didn't understand.\nWhat day would suit you? You can say things like 'tomorrow' or 'next Friday'.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "24 dec 10:00 am",
+        "bot": "Thu 24 Dec at 10:00 AM isn't available with Mira. The nearest free slots are:\n1. Thu 24 Dec at 9:00 AM (Mira)\n2. Thu 24 Dec at 5:00 PM (Mira)\n3. Fri 25 Dec at 1:30 PM (Mira)\nReply with a number or another time.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "the first one",
+        "bot": "Move your Hair Colour from Fri 1 Jan at 9:00 AM to Thu 24 Dec at 9:00 AM with Mira? (yes/no)",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "yes",
+        "bot": "Done! Your Hair Colour is now on Thu 24 Dec at 9:00 AM with Mira. Ref #142.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "reschedule",
+      "lang": "en",
+      "service": "cut_style",
+      "stylist": "mira",
+      "date": "2026-12-29",
+      "time": "17:30:00",
+      "upfront": [],
+      "faq": null,
+      "appt_id": 143
+    },
+    "success": true,
+    "turns": 5,
+    "transcript": [
+      {
+        "user": "i need to rescheduel my appointment",
+        "bot": "Let's move your Cut & Style on Mon 28 Dec at 12:30 PM. What new day and time would you like?",
+        "state": "COLLECT",
+        "intent": "reschedule"
+      },
+      {
+        "user": "sorry, my phone died",
+        "bot": "Sorry, I didn't understand.\nWhat day would suit you? You can say things like 'tomorrow' or 'next Friday'.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "29/12 17:30",
+        "bot": "Move your Cut & Style from Mon 28 Dec at 12:30 PM to Tue 29 Dec at 5:30 PM with Mira? (yes/no)",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "ok wait",
+        "bot": "Please reply yes or no.",
+        "state": "CONFIRM",
+        "intent": "affirm"
+      },
+      {
+        "user": "yes",
+        "bot": "Done! Your Cut & Style is now on Tue 29 Dec at 5:30 PM with Mira. Ref #143.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "id",
+      "service": "manicure",
+      "stylist": "dion",
+      "date": "2026-12-31",
+      "time": "09:00:00",
+      "upfront": [
+        "stylist",
+        "date",
+        "time"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 5,
+    "transcript": [
+      {
+        "user": "mau booking sama Dion tangagl 31 jam 9 pagi",
+        "bot": "Layanan apa yang Anda inginkan? Contohnya: Potong & Tata Rambut, Potong Rambut Pria, Pewarnaan Rambut, Manikur, Facial.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "mankiur",
+        "bot": "Hari apa yang Anda inginkan? Misalnya 'besok' atau 'jumat depan'.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "tanggal 31",
+        "bot": "Kamis, 31 Des 2026 pukul 09.00 tidak tersedia dengan Dion. Slot kosong terdekat:\n1. Kamis, 31 Des 2026 pukul 10.30 (Dion)\n2. Kamis, 31 Des 2026 pukul 11.00 (Dion)\n3. Kamis, 31 Des 2026 pukul 11.30 (Dion)\nBalas dengan nomor atau jam lain.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "1",
+        "bot": "Mohon konfirmasi: Manikur dengan Dion pada Kamis, 31 Des 2026 pukul 10.30 (45 menit, $28). Saya booking sekarang?",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "ya",
+        "bot": "Berhasil! Manikur dengan Dion pada Kamis, 31 Des 2026 pukul 10.30. Nomor booking #144. Balas 'ganti jadwal' atau 'batal' kapan saja.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "en",
+      "service": "manicure",
+      "stylist": null,
+      "date": "2026-12-24",
+      "time": "17:30:00",
+      "upfront": [
+        "stylist",
+        "time"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 6,
+    "transcript": [
+      {
+        "user": "could i get an appointment for 5:30pm",
+        "bot": "Which service would you like? For example: Cut & Style, Men's Cut, Hair Colour, Manicure, Facial.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "one sec",
+        "bot": "Sorry, I didn't understand.\nWhich service would you like? For example: Cut & Style, Men's Cut, Hair Colour, Manicure, Facial.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "manicure",
+        "bot": "Do you have a preferred stylist for the Manicure? Dion can do it, or say 'anyone'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "no preference",
+        "bot": "What day would suit you? You can say things like 'tomorrow' or 'next Friday'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "24 dec",
+        "bot": "Please confirm: Manicure with Dion on Thu 24 Dec at 5:30 PM (45 min, $28). Shall I book it?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "yes",
+        "bot": "You're booked! Manicure with Dion on Thu 24 Dec at 5:30 PM. Booking ref #145. Reply 'reschedule' or 'cancel' anytime.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "handoff",
+      "lang": "en",
+      "service": null,
+      "stylist": null,
+      "date": null,
+      "time": null,
+      "upfront": [],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 1,
+    "transcript": [
+      {
+        "user": "i want to speak to a human please",
+        "bot": "I'm connecting you with a member of our team (ticket #1). They'll reply here shortly. Type 'bot' to return to me.",
+        "state": "HANDOFF",
+        "intent": "handoff"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "reschedule",
+      "lang": "en",
+      "service": "beard_trim",
+      "stylist": "dion",
+      "date": "2026-12-29",
+      "time": "14:30:00",
+      "upfront": [
+        "date"
+      ],
+      "faq": null,
+      "appt_id": 146
+    },
+    "success": true,
+    "turns": 2,
+    "transcript": [
+      {
+        "user": "can i move my appointment to 29/12 at 2:30pm",
+        "bot": "Move your Beard Trim from Tue 22 Dec at 12:30 PM to Tue 29 Dec at 2:30 PM with Dion? (yes/no)",
+        "state": "CONFIRM",
+        "intent": "reschedule"
+      },
+      {
+        "user": "yes",
+        "bot": "Done! Your Beard Trim is now on Tue 29 Dec at 2:30 PM with Dion. Ref #146.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "handoff",
+      "lang": "en",
+      "service": null,
+      "stylist": null,
+      "date": null,
+      "time": null,
+      "upfront": [],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 1,
+    "transcript": [
+      {
+        "user": "can i talk to a real person",
+        "bot": "I'm connecting you with a member of our team (ticket #2). They'll reply here shortly. Type 'bot' to return to me.",
+        "state": "HANDOFF",
+        "intent": "handoff"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "en",
+      "service": "colour",
+      "stylist": "sasha",
+      "date": "2026-12-28",
+      "time": "09:00:00",
+      "upfront": [
+        "stylist"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 8,
+    "transcript": [
+      {
+        "user": "can i book with Sasha",
+        "bot": "Which service would you like? For example: Cut & Style, Men's Cut, Hair Colour, Manicure, Facial.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "one sec",
+        "bot": "Sorry, I didn't understand.\nWhich service would you like? For example: Cut & Style, Men's Cut, Hair Colour, Manicure, Facial.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "colour",
+        "bot": "What day would suit you? You can say things like 'tomorrow' or 'next Friday'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "28 dec",
+        "bot": "What time on Mon 28 Dec? Free start times include 11:30 AM, 12:30 PM, 4:00 PM, 5:00 PM.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "at 9",
+        "bot": "Mon 28 Dec at 9:00 AM isn't available with Sasha. The nearest free slots are:\n1. Mon 28 Dec at 11:30 AM (Sasha)\n2. Mon 28 Dec at 12:00 PM (Sasha)\n3. Mon 28 Dec at 12:30 PM (Sasha)\nReply with a number or another time.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "1",
+        "bot": "Please confirm: Hair Colour with Sasha on Mon 28 Dec at 11:30 AM (120 min, $120). Shall I book it?",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "what?",
+        "bot": "Please reply yes or no.",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "yes",
+        "bot": "You're booked! Hair Colour with Sasha on Mon 28 Dec at 11:30 AM. Booking ref #147. Reply 'reschedule' or 'cancel' anytime.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "en",
+      "service": "facial",
+      "stylist": null,
+      "date": "2026-12-24",
+      "time": "16:30:00",
+      "upfront": [
+        "service",
+        "date",
+        "time"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 5,
+    "transcript": [
+      {
+        "user": "can i book facial 24 dec 4:30 pm",
+        "bot": "Do you have a preferred stylist for the Facial? Dion work that day, or say 'anyone'.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "anyone",
+        "bot": "Thu 24 Dec at 4:30 PM isn't available. The nearest free slots are:\n1. Thu 24 Dec at 2:30 PM (Dion)\n2. Thu 24 Dec at 3:00 PM (Dion)\n3. Thu 24 Dec at 3:30 PM (Dion)\nReply with a number or another time.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "what?",
+        "bot": "Please reply with 1-3 or another time.\n1. Thu 24 Dec at 2:30 PM (Dion)\n2. Thu 24 Dec at 3:00 PM (Dion)\n3. Thu 24 Dec at 3:30 PM (Dion)",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "the first one",
+        "bot": "Please confirm: Facial with Dion on Thu 24 Dec at 2:30 PM (60 min, $70). Shall I book it?",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "yes",
+        "bot": "You're booked! Facial with Dion on Thu 24 Dec at 2:30 PM. Booking ref #148. Reply 'reschedule' or 'cancel' anytime.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "cancel",
+      "lang": "en",
+      "service": "beard_trim",
+      "stylist": "dion",
+      "date": "2026-12-28",
+      "time": "11:00:00",
+      "upfront": [],
+      "faq": null,
+      "appt_id": 149
+    },
+    "success": true,
+    "turns": 2,
+    "transcript": [
+      {
+        "user": "please cancel my appointment",
+        "bot": "Cancel your Beard Trim with Dion on Tue 29 Dec at 3:30 PM? (yes/no)",
+        "state": "CANCEL_CONFIRM",
+        "intent": "cancel"
+      },
+      {
+        "user": "yes",
+        "bot": "Your Beard Trim on Tue 29 Dec at 3:30 PM has been cancelled. Hope to see you soon!",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "en",
+      "service": "blow_dry",
+      "stylist": null,
+      "date": "2026-12-31",
+      "time": "09:00:00",
+      "upfront": [
+        "service",
+        "stylist",
+        "time"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 5,
+    "transcript": [
+      {
+        "user": "could i get an appointment for blow dry 9:00 am",
+        "bot": "Do you have a preferred stylist for the Blow-dry? Mira and Theo can do it, or say 'anyone'.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "anyone",
+        "bot": "What day would suit you? You can say things like 'tomorrow' or 'next Friday'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "next thursday",
+        "bot": "Please confirm: Blow-dry with Theo on Thu 31 Dec at 9:00 AM (45 min, $35). Shall I book it?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "sorry, my phone died",
+        "bot": "Please reply yes or no.",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "yes",
+        "bot": "You're booked! Blow-dry with Theo on Thu 31 Dec at 9:00 AM. Booking ref #150. Reply 'reschedule' or 'cancel' anytime.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "id",
+      "service": "facial",
+      "stylist": null,
+      "date": "2026-12-30",
+      "time": "09:00:00",
+      "upfront": [
+        "stylist"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 6,
+    "transcript": [
+      {
+        "user": "saya mau buat janji",
+        "bot": "Layanan apa yang Anda inginkan? Contohnya: Potong & Tata Rambut, Potong Rambut Pria, Pewarnaan Rambut, Manikur, Facial.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "facial",
+        "bot": "Ada stylist pilihan untuk Facial? Yang bisa: Sasha dan Dion, atau jawab 'siapa saja'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "sebentar kak",
+        "bot": "Maaf, saya belum paham.\nHari apa yang Anda inginkan? Misalnya 'besok' atau 'jumat depan'.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "tanggal 30",
+        "bot": "Jam berapa pada Rabu, 30 Des 2026? Jam yang masih kosong antara lain 09.00, 12.00, 16.30, 18.00.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "pukul 09.00",
+        "bot": "Mohon konfirmasi: Facial dengan Sasha pada Rabu, 30 Des 2026 pukul 09.00 (60 menit, $70). Saya booking sekarang?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "ya",
+        "bot": "Berhasil! Facial dengan Sasha pada Rabu, 30 Des 2026 pukul 09.00. Nomor booking #151. Balas 'ganti jadwal' atau 'batal' kapan saja.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "id",
+      "service": "facial",
+      "stylist": "sasha",
+      "date": "2026-12-28",
+      "time": "12:30:00",
+      "upfront": [
+        "time"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 13,
+    "transcript": [
+      {
+        "user": "saya mau pesan jam 12.30 siang",
+        "bot": "Layanan apa yang Anda inginkan? Contohnya: Potong & Tata Rambut, Potong Rambut Pria, Pewarnaan Rambut, Manikur, Facial.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "wkwk",
+        "bot": "Maaf, saya belum paham.\nLayanan apa yang Anda inginkan? Contohnya: Potong & Tata Rambut, Potong Rambut Pria, Pewarnaan Rambut, Manikur, Facial.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "facial",
+        "bot": "Ada stylist pilihan untuk Facial? Yang bisa: Sasha dan Dion, atau jawab 'siapa saja'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "wkwk",
+        "bot": "Maaf, saya belum paham.\nHari apa yang Anda inginkan? Misalnya 'besok' atau 'jumat depan'.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "senin depan",
+        "bot": "Mohon konfirmasi: Facial dengan Dion pada Senin, 28 Des 2026 pukul 12.30 (60 menit, $70). Saya booking sekarang?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "tidak",
+        "bot": "Baik. Apa yang ingin diubah: layanan, stylist, tanggal, atau jam?",
+        "state": "COLLECT",
+        "intent": "deny"
+      },
+      {
+        "user": "stylist",
+        "bot": "Ada stylist pilihan untuk Facial? Yang bisa: Sasha dan Dion, atau jawab 'siapa saja'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "wkwk",
+        "bot": "Maaf, saya belum paham.\nMohon konfirmasi: Facial dengan Dion pada Senin, 28 Des 2026 pukul 12.30 (60 menit, $70). Saya booking sekarang?",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "tidak",
+        "bot": "Baik. Apa yang ingin diubah: layanan, stylist, tanggal, atau jam?",
+        "state": "COLLECT",
+        "intent": "deny"
+      },
+      {
+        "user": "stylist",
+        "bot": "Ada stylist pilihan untuk Facial? Yang bisa: Sasha dan Dion, atau jawab 'siapa saja'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "Sasha",
+        "bot": "Senin, 28 Des 2026 pukul 12.30 tidak tersedia dengan Sasha. Slot kosong terdekat:\n1. Senin, 28 Des 2026 pukul 13.30 (Sasha)\n2. Senin, 28 Des 2026 pukul 14.00 (Sasha)\n3. Senin, 28 Des 2026 pukul 16.00 (Sasha)\nBalas dengan nomor atau jam lain.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "yang pertama",
+        "bot": "Mohon konfirmasi: Facial dengan Sasha pada Senin, 28 Des 2026 pukul 13.30 (60 menit, $70). Saya booking sekarang?",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "ya",
+        "bot": "Berhasil! Facial dengan Sasha pada Senin, 28 Des 2026 pukul 13.30. Nomor booking #152. Balas 'ganti jadwal' atau 'batal' kapan saja.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "reschedule",
+      "lang": "id",
+      "service": "beard_trim",
+      "stylist": "dion",
+      "date": "2026-12-29",
+      "time": "16:00:00",
+      "upfront": [],
+      "faq": null,
+      "appt_id": 153
+    },
+    "success": true,
+    "turns": 5,
+    "transcript": [
+      {
+        "user": "saya mau ganti jadwal",
+        "bot": "Kita pindahkan Rapikan Jenggot Anda pada Senin, 28 Des 2026 pukul 13.00. Mau diganti ke hari dan jam berapa?",
+        "state": "COLLECT",
+        "intent": "reschedule"
+      },
+      {
+        "user": "apa?",
+        "bot": "Maaf, saya belum paham.\nHari apa yang Anda inginkan? Misalnya 'besok' atau 'jumat depan'.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "selasa depan pukul 16.00",
+        "bot": "Pindahkan Rapikan Jenggot dari Senin, 28 Des 2026 pukul 13.00 ke Selasa, 29 Des 2026 pukul 16.00 dengan Dion? (ya/tidak)",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "hmm bentar",
+        "bot": "Mohon balas ya atau tidak.",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "ya",
+        "bot": "Selesai! Rapikan Jenggot Anda sekarang pada Selasa, 29 Des 2026 pukul 16.00 dengan Dion. Nomor #153.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "faq",
+      "lang": "id",
+      "service": "blow_dry",
+      "stylist": null,
+      "date": null,
+      "time": null,
+      "upfront": [],
+      "faq": "faq_services",
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 1,
+    "transcript": [
+      {
+        "user": "layanan apa saja yang ada",
+        "bot": "Layanan kami: Potong & Tata Rambut, Potong Rambut Pria, Blow-dry, Pewarnaan Rambut, Highlight, Manikur, Pedikur, Facial, Rapikan Jenggot. Mau booking salah satunya?",
+        "state": "IDLE",
+        "intent": "faq_services"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "en",
+      "service": "facial",
+      "stylist": null,
+      "date": "2026-12-28",
+      "time": "09:30:00",
+      "upfront": [
+        "service",
+        "date",
+        "time"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 3,
+    "transcript": [
+      {
+        "user": "could i get an appointment for facial dec 28 09:30",
+        "bot": "Do you have a preferred stylist for the Facial? Sasha and Dion work that day, or say 'anyone'.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "one sec",
+        "bot": "Sorry, I didn't understand.\nPlease confirm: Facial with Dion on Mon 28 Dec at 9:30 AM (60 min, $70). Shall I book it?",
+        "state": "CONFIRM",
+        "intent": "unknown"
+      },
+      {
+        "user": "yes",
+        "bot": "You're booked! Facial with Dion on Mon 28 Dec at 9:30 AM. Booking ref #154. Reply 'reschedule' or 'cancel' anytime.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "id",
+      "service": "beard_trim",
+      "stylist": null,
+      "date": "2026-12-28",
+      "time": "13:00:00",
+      "upfront": [
+        "service"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 7,
+    "transcript": [
+      {
+        "user": "mau booking rapkian jenggot",
+        "bot": "Ada stylist pilihan untuk Rapikan Jenggot? Yang bisa: Theo dan Dion, atau jawab 'siapa saja'.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "siapa saja",
+        "bot": "Hari apa yang Anda inginkan? Misalnya 'besok' atau 'jumat depan'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "sebentar kak",
+        "bot": "Maaf, saya belum paham.\nHari apa yang Anda inginkan? Misalnya 'besok' atau 'jumat depan'.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "28 desember",
+        "bot": "Jam berapa pada Senin, 28 Des 2026? Jam yang masih kosong antara lain 10.30, 13.00, 16.30, 18.30.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "tunggu ya",
+        "bot": "Maaf, saya belum paham.\nJam berapa pada Senin, 28 Des 2026? Jam yang masih kosong antara lain 10.30, 13.00, 16.30, 18.30.",
+        "state": "COLLECT",
+        "intent": "affirm"
+      },
+      {
+        "user": "pukul 13.00",
+        "bot": "Mohon konfirmasi: Rapikan Jenggot dengan Dion pada Senin, 28 Des 2026 pukul 13.00 (30 menit, $20). Saya booking sekarang?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "ya",
+        "bot": "Berhasil! Rapikan Jenggot dengan Dion pada Senin, 28 Des 2026 pukul 13.00. Nomor booking #155. Balas 'ganti jadwal' atau 'batal' kapan saja.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "book",
+      "lang": "id",
+      "service": "beard_trim",
+      "stylist": null,
+      "date": "2026-12-30",
+      "time": "12:00:00",
+      "upfront": [
+        "service",
+        "stylist"
+      ],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 6,
+    "transcript": [
+      {
+        "user": "aku mau booking rapikan jenggot",
+        "bot": "Ada stylist pilihan untuk Rapikan Jenggot? Yang bisa: Theo dan Dion, atau jawab 'siapa saja'.",
+        "state": "COLLECT",
+        "intent": "book"
+      },
+      {
+        "user": "siapa saja",
+        "bot": "Hari apa yang Anda inginkan? Misalnya 'besok' atau 'jumat depan'.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "tanggal 30",
+        "bot": "Jam berapa pada Rabu, 30 Des 2026? Jam yang masih kosong antara lain 11.00, 13.30, 16.00, 18.30.",
+        "state": "COLLECT",
+        "intent": "inform"
+      },
+      {
+        "user": "apa?",
+        "bot": "Maaf, saya belum paham.\nJam berapa pada Rabu, 30 Des 2026? Jam yang masih kosong antara lain 11.00, 13.30, 16.00, 18.30.",
+        "state": "COLLECT",
+        "intent": "unknown"
+      },
+      {
+        "user": "jam 12 siang",
+        "bot": "Mohon konfirmasi: Rapikan Jenggot dengan Theo pada Rabu, 30 Des 2026 pukul 12.00 (30 menit, $20). Saya booking sekarang?",
+        "state": "CONFIRM",
+        "intent": "inform"
+      },
+      {
+        "user": "ya",
+        "bot": "Berhasil! Rapikan Jenggot dengan Theo pada Rabu, 30 Des 2026 pukul 12.00. Nomor booking #156. Balas 'ganti jadwal' atau 'batal' kapan saja.",
+        "state": "IDLE",
+        "intent": "affirm"
+      }
+    ]
+  },
+  {
+    "goal": {
+      "kind": "handoff",
+      "lang": "en",
+      "service": null,
+      "stylist": null,
+      "date": null,
+      "time": null,
+      "upfront": [],
+      "faq": null,
+      "appt_id": null
+    },
+    "success": true,
+    "turns": 1,
+    "transcript": [
+      {
+        "user": "can i talk to a real person",
+        "bot": "I'm connecting you with a member of our team (ticket #3). They'll reply here shortly. Type 'bot' to return to me.",
+        "state": "HANDOFF",
+        "intent": "handoff"
+      }
+    ]
+  }
+]

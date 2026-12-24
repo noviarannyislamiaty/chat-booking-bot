@@ -1,0 +1,13 @@
+# 01_book_all_in_one_en  (PASS)
+
+USER: Hi
+BOT:  Hi Ana! Welcome to Velvet Comb Studios (fictional). I can book, reschedule or cancel appointments, and answer questions about hours, prices and services. How can I help?
+      [state=IDLE intent=greet conf=0.96]
+
+USER: Can I book a haircut with Mira tomorrow at 11:30am?
+BOT:  Please confirm: Cut & Style with Mira on Tue 22 Dec at 11:30 AM (60 min, $55). Shall I book it?
+      [state=CONFIRM intent=book conf=0.8]
+
+USER: yes
+BOT:  You're booked! Cut & Style with Mira on Tue 22 Dec at 11:30 AM. Booking ref #137. Reply 'reschedule' or 'cancel' anytime.
+      [state=IDLE intent=affirm conf=0.98]

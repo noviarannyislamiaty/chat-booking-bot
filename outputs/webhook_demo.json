@@ -1,0 +1,143 @@
+[
+  {
+    "request": {
+      "event_id": "evt_demo_0",
+      "timestamp": "2026-12-21T09:00:00Z",
+      "channel": "generic",
+      "sender": {
+        "id": "demo-user-1",
+        "name": "Ana",
+        "locale": "en"
+      },
+      "message": {
+        "type": "text",
+        "text": "hi"
+      }
+    },
+    "status": 200,
+    "response": {
+      "status": "ok",
+      "event_id": "evt_demo_0",
+      "recipient": "demo-user-1",
+      "replies": [
+        {
+          "type": "text",
+          "text": "Hi Ana! Welcome to Velvet Comb Studios (fictional). I can book, reschedule or cancel appointments, and answer questions about hours, prices and services. How can I help?"
+        }
+      ],
+      "quick_replies": [
+        "Book",
+        "Reschedule",
+        "Cancel",
+        "Opening hours",
+        "Prices"
+      ],
+      "state": "IDLE",
+      "intent": "greet",
+      "confidence": 0.962,
+      "intent_source": "model",
+      "expecting": null,
+      "handoff": false,
+      "event": null,
+      "lang": "en"
+    }
+  },
+  {
+    "request": {
+      "event_id": "evt_demo_1",
+      "timestamp": "2026-12-21T09:00:00Z",
+      "channel": "generic",
+      "sender": {
+        "id": "demo-user-1",
+        "name": "Ana",
+        "locale": "en"
+      },
+      "message": {
+        "type": "text",
+        "text": "book a facial with Sasha tomorrow at 10am"
+      }
+    },
+    "status": 200,
+    "response": {
+      "status": "ok",
+      "event_id": "evt_demo_1",
+      "recipient": "demo-user-1",
+      "replies": [
+        {
+          "type": "text",
+          "text": "Sasha doesn't work on Tue 22 Dec. You could pick another day, or say 'anyone'."
+        }
+      ],
+      "quick_replies": [],
+      "state": "COLLECT",
+      "intent": "book",
+      "confidence": 0.538,
+      "intent_source": "model",
+      "expecting": "date",
+      "handoff": false,
+      "event": null,
+      "lang": "en"
+    }
+  },
+  {
+    "request": {
+      "event_id": "evt_demo_2",
+      "timestamp": "2026-12-21T09:00:00Z",
+      "channel": "generic",
+      "sender": {
+        "id": "demo-user-1",
+        "name": "Ana",
+        "locale": "en"
+      },
+      "message": {
+        "type": "text",
+        "text": "yes"
+      }
+    },
+    "status": 200,
+    "response": {
+      "status": "ok",
+      "event_id": "evt_demo_2",
+      "recipient": "demo-user-1",
+      "replies": [
+        {
+          "type": "text",
+          "text": "Sorry, I didn't understand."
+        },
+        {
+          "type": "text",
+          "text": "What day would suit you? You can say things like 'tomorrow' or 'next Friday'."
+        }
+      ],
+      "quick_replies": [
+        "Today",
+        "Tomorrow",
+        "Next Monday"
+      ],
+      "state": "COLLECT",
+      "intent": "affirm",
+      "confidence": 0.976,
+      "intent_source": "model",
+      "expecting": "date",
+      "handoff": false,
+      "event": null,
+      "lang": "en"
+    }
+  },
+  {
+    "request": "replay of evt_demo_2 (same event_id)",
+    "status": 200,
+    "response": {
+      "status": "duplicate",
+      "event_id": "evt_demo_2",
+      "replies": []
+    }
+  },
+  {
+    "request": "bad signature",
+    "status": 401,
+    "response": {
+      "detail": "signature mismatch"
+    }
+  }
+]

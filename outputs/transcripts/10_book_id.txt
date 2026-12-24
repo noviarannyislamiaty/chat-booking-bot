@@ -1,0 +1,17 @@
+# 10_book_id  (PASS)
+
+USER: Halo
+BOT:  Halo Sari! Selamat datang di Velvet Comb Studios (fictional). Saya bisa membuat, mengubah, atau membatalkan janji, serta menjawab pertanyaan soal jam buka, harga, dan layanan. Ada yang bisa dibantu?
+      [state=IDLE intent=greet conf=0.95]
+
+USER: mau booking potong rambut besok jam 3 sore
+BOT:  Ada stylist pilihan untuk Potong & Tata Rambut? Yang bisa: Mira dan Theo, atau jawab 'siapa saja'.
+      [state=COLLECT intent=book conf=0.93]
+
+USER: siapa saja
+BOT:  Mohon konfirmasi: Potong & Tata Rambut dengan Theo pada Selasa, 22 Des 2026 pukul 15.00 (60 menit, $55). Saya booking sekarang?
+      [state=CONFIRM intent=inform conf=0.65]
+
+USER: ya
+BOT:  Berhasil! Potong & Tata Rambut dengan Theo pada Selasa, 22 Des 2026 pukul 15.00. Nomor booking #146. Balas 'ganti jadwal' atau 'batal' kapan saja.
+      [state=IDLE intent=affirm conf=0.85]

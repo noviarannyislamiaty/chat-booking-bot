@@ -1,0 +1,25 @@
+# 05_change_time_at_confirmation_en  (PASS)
+
+USER: book a men's cut with Theo on friday at 10am
+BOT:  Fri 25 Dec at 10:00 AM isn't available with Theo. The nearest free slots are:
+      1. Fri 25 Dec at 9:00 AM (Theo)
+      2. Fri 25 Dec at 9:30 AM (Theo)
+      3. Fri 25 Dec at 10:30 AM (Theo)
+      Reply with a number or another time.
+      [state=COLLECT intent=book conf=0.54]
+
+USER: no
+BOT:  No problem. What would you like to change: the service, stylist, date or time?
+      [state=COLLECT intent=deny conf=0.99]
+
+USER: time
+BOT:  What time on Fri 25 Dec? Free start times include 9:00 AM, 12:00 PM, 3:00 PM, 6:30 PM.
+      [state=COLLECT intent=unknown conf=0.25]
+
+USER: 3pm
+BOT:  Please confirm: Men's Cut with Theo on Fri 25 Dec at 3:00 PM (30 min, $30). Shall I book it?
+      [state=CONFIRM intent=inform conf=0.97]
+
+USER: yes
+BOT:  You're booked! Men's Cut with Theo on Fri 25 Dec at 3:00 PM. Booking ref #141. Reply 'reschedule' or 'cancel' anytime.
+      [state=IDLE intent=affirm conf=0.98]

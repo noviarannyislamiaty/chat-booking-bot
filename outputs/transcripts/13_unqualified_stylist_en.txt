@@ -1,0 +1,21 @@
+# 13_unqualified_stylist_en  (PASS)
+
+USER: book a pedicure with Mira
+BOT:  Mira doesn't do Pedicure. Dion do. Who would you like?
+      [state=COLLECT intent=book conf=0.86]
+
+USER: Dion
+BOT:  What day would suit you? You can say things like 'tomorrow' or 'next Friday'.
+      [state=COLLECT intent=inform conf=0.89]
+
+USER: tomorrow
+BOT:  What time on Tue 22 Dec? Free start times include 9:00 AM, 12:30 PM, 2:30 PM, 6:00 PM.
+      [state=COLLECT intent=inform conf=0.94]
+
+USER: noon
+BOT:  Please confirm: Pedicure with Dion on Tue 22 Dec at 12:00 PM (60 min, $38). Shall I book it?
+      [state=CONFIRM intent=inform conf=0.97]
+
+USER: yes
+BOT:  You're booked! Pedicure with Dion on Tue 22 Dec at 12:00 PM. Booking ref #148. Reply 'reschedule' or 'cancel' anytime.
+      [state=IDLE intent=affirm conf=0.98]

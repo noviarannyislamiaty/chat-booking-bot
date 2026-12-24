@@ -1,0 +1,25 @@
+# 02_book_step_by_step_en  (PASS)
+
+USER: I'd like to make an appointment
+BOT:  Which service would you like? For example: Cut & Style, Men's Cut, Hair Colour, Manicure, Facial.
+      [state=COLLECT intent=book conf=0.4]
+
+USER: a manicure
+BOT:  Do you have a preferred stylist for the Manicure? Dion can do it, or say 'anyone'.
+      [state=COLLECT intent=inform conf=0.8]
+
+USER: anyone is fine
+BOT:  What day would suit you? You can say things like 'tomorrow' or 'next Friday'.
+      [state=COLLECT intent=inform conf=0.58]
+
+USER: thursday
+BOT:  What time on Thu 24 Dec? Free start times include 9:00 AM, 1:00 PM, 3:30 PM, 6:00 PM.
+      [state=COLLECT intent=inform conf=0.94]
+
+USER: 2pm
+BOT:  Please confirm: Manicure with Dion on Thu 24 Dec at 2:00 PM (45 min, $28). Shall I book it?
+      [state=CONFIRM intent=inform conf=0.97]
+
+USER: yes
+BOT:  You're booked! Manicure with Dion on Thu 24 Dec at 2:00 PM. Booking ref #138. Reply 'reschedule' or 'cancel' anytime.
+      [state=IDLE intent=affirm conf=0.98]

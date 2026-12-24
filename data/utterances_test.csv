@@ -1,0 +1,211 @@
+text,intent,lang
+a blow dry please,inform,en
+change the date of my blow dry.,reschedule,en
+saya mau booking cat rambut,book,id
+tarifnya berapa,faq_prices,id
+new booking please,book,en
+mau reservasi blow dry sama Theo,book,id
+scratch my booking for next monday,cancel,en
+makasih banyak kak,thanks,id
+cukur saja,inform,id
+scratch my booking for tomorrow,cancel,en
+can i move my booking to next monday,reschedule,en
+what do you charge for hair colour,faq_prices,en
+what do you charge for hair colour.,faq_prices,en
+what do you charge for men's cut!,faq_prices,en
+lusa jam 11 dong,inform,id
+what does a cut and style cost,faq_prices,en
+tidak benar,deny,id
+balayage with Sasha,inform,en
+can i move my booking to saturday,reschedule,en
+please cancel my haircut,cancel,en
+saya mau datang senin depan jam jam 3 sore untuk blow dry,book,id
+what does a manicure cost,faq_prices,en
+scratch my booking for in 3 days,cancel,en
+a manicure please,inform,en
+change the date of my highlights,reschedule,en
+please book Mira for my manicure,book,en
+mau ubah jadwal ke sabtu,reschedule,id
+tolong ubah jam booking saya ke jam 11,reschedule,id
+reserve a slot for a highlights,book,en
+Ok,affirm,en
+betul ya,affirm,id
+What are your opening hours,faq_hours,en
+change the date of my balayage,reschedule,en
+biayanya berapa,faq_prices,id
+Change the date of my cut and style,reschedule,en
+saya mau datang rabu jam jam 11 untuk manikur,book,id
+Dadah,goodbye,id
+saya mau booking rapikan jenggot,book,id
+what does a haircut cost,faq_prices,en
+cut and style with Sasha,inform,en
+saya mau datang hari jumat jam pukul 14.00 untuk highlight,book,id
+what does a beard trim cost!,faq_prices,en
+can i move my booking to next week,reschedule,en
+highlights with Sasha,inform,en
+please book Sasha for my haircut,book,en
+Make an appointment for a men's cut please,book,en
+reserve a slot for a hair colour,book,en
+salonnya buka sampai jam berapa,faq_hours,id
+please cancel my balayage,cancel,en
+tolong batalkan jadwal cukur saya,cancel,id
+make an appointment for a manicure please,book,en
+iya boleh,affirm,id
+saya mau datang besok jam jam 10 pagi untuk potong rambut,book,id
+Lusa jam 11,inform,id
+scratch my booking for saturday,cancel,en
+okay,affirm,en
+Mau ubah jadwal ke senin depan,reschedule,id
+please book Mira for my pedicure,book,en
+jam 3 sore aja ya?,inform,id
+Lusa jam 3 sore,inform,id
+can i rebook my men's cut for dec 28,reschedule,en
+alamatnya di mana kak dong,faq_location,id
+jam 3 sore aja ya kak,inform,id
+rapikan jenggot saja,inform,id
+reserve a slot for a nails,book,en
+yo,greet,en
+mau reservasi cukur sama Dion,book,id
+can i move my booking to friday,reschedule,en
+reserve a slot for a beard trim,book,en
+saya mau booking cukur,book,id
+what do you charge for nails,faq_prices,en
+Tolong batalkan jadwal potong rambut saya,cancel,id
+can i rebook my manicure for this thursday,reschedule,en
+drop my reservation,cancel,en
+please cancel my nails,cancel,en
+Can i move my booking to today,reschedule,en
+can a manager call me,handoff,en
+Mau reservasi blow dry sama theo,book,id
+mau reservasi rapikan jenggot sama Mira,book,id
+Sure,affirm,en
+rabu jam 4 sore,inform,id
+what treatments are available,faq_services,en
+connect me to staff,handoff,en
+with Dion,inform,en
+tolong ubah jam booking saya ke pukul 14.00,reschedule,id
+a color please?,inform,en
+which services can i book,faq_services,en
+mau reservasi pedikur sama Dion?,book,id
+a beard trim please,inform,en
+bukan?,deny,id
+blow dry saja,inform,id
+sampai nanti,goodbye,id
+menu perawatan apa saja,faq_services,id
+make an appointment for a hair colour please,book,en
+"yes, book it",affirm,en
+can i see the pricing,faq_prices,en
+tolong ubah jam booking saya ke jam 10 pagi,reschedule,id
+mau ubah jadwal ke lusa,reschedule,id
+what does a blow dry cost,faq_prices,en
+Please cancel my pedicure,cancel,en
+hair colour with Sasha,inform,en
+jam buka salon kapan,faq_hours,id
+saya mau booking potong rambut,book,id
+what does a hair colour cost,faq_prices,en
+saya mau datang senin depan jam jam 3 sore untuk potong rambut?,book,id
+can i rebook my cut and style for in 3 days pls,reschedule,en
+tolong batalkan jadwal blow dry saya,cancel,id
+what do you charge for highlights,faq_prices,en
+please book Sasha for my men's cut,book,en
+change the date of my manicure,reschedule,en
+lusa jam 4 sore,inform,id
+make an appointment for a men's cut please!,book,en
+can i move my booking to this thursday,reschedule,en
+tolong batalkan jadwal manikur saya,cancel,id
+mau ubah jadwal ke rabu,reschedule,id
+opening times?,faq_hours,en
+please book Dion for my highlights,book,en
+a hair colour please!,inform,en
+hai kak,greet,id
+can i rebook my cut and style for saturday :),reschedule,en
+manikur saja,inform,id
+talk to support,handoff,en
+mau ubah jadwal ke senin depan,reschedule,id
+noon works for me,inform,en
+i'd like an appointment,book,en
+saya mau datang lusa jam pukul 14.00 untuk rapikan jenggot,book,id
+rabu jam 4 sore?,inform,id
+"no, that's wrong",deny,en
+sambungkan ke CS,handoff,id
+jam 10 pagi aja ya,inform,id
+change the date of my men's cut,reschedule,en
+check my reservation,check_booking,en
+cheers,thanks,en
+can i move my booking to wednesday,reschedule,en
+2:30 pm works for me,inform,en
+make an appointment for a pedicure please,book,en
+what does a facial cost,faq_prices,en
+pukul 14.00 aja ya,inform,id
+please book Mira for my hair colour,book,en
+terima kasih?,thanks,id
+can i rebook my nails for dec 28?,reschedule,en
+what do you charge for beard trim,faq_prices,en
+tolong batalkan jadwal potong rambut saya,cancel,id
+saya mau booking blow dry,book,id
+jadwal saya kapan ya,check_booking,id
+10am works for me,inform,en
+tanggal 24 jam 4 sore?,inform,id
+saya mau datang sabtu jam jam 10 pagi untuk facial,book,id
+can i rebook my facial for this thursday,reschedule,en
+reserve a slot for a facial,book,en
+tolong ubah jam booking saya ke jam 4 sore,reschedule,id
+jam 3 sore aja ya,inform,id
+tolong batalkan jadwal cat rambut saya,cancel,id
+make an appointment for a hair colour please pls,book,en
+Please cancel my men's cut,cancel,en
+where is the salon please,faq_location,en
+change the date of my color,reschedule,en
+can i rebook my beard trim for next week,reschedule,en
+scratch my booking for dec 28,cancel,en
+mau reservasi warna rambut sama Dion,book,id
+What do you charge for pedicure,faq_prices,en
+batalkan booking saya,cancel,id
+make an appointment for a men's cut please,book,en
+saya mau booking pedikur,book,id
+"Nope, wrong",deny,en
+with Mira pls,inform,en
+please cancel my color,cancel,en
+lokasinya di mana,faq_location,id
+change the date of my cut and style :),reschedule,en
+wrong,deny,en
+list of services,faq_services,en
+pedikur saja ya,inform,id
+with Theo,inform,en
+reserve a slot for a blow dry,book,en
+Tolong ubah jam booking saya ke pukul 14.00,reschedule,id
+jam 4 sore aja ya,inform,id
+scratch my booking for friday,cancel,en
+what does a color cost,faq_prices,en
+that's all,goodbye,en
+3pm works for me,inform,en
+hari jumat jam 4 sore,inform,id
+reserve a slot for a cut and style,book,en
+scratch my booking for the 23rd,cancel,en
+hey there,greet,en
+mau reservasi rapikan jenggot sama Theo,book,id
+blow dry with Sasha,inform,en
+mau reservasi rapikan jenggot sama Sasha,book,id
+with Mira,inform,en
+highlight saja?,inform,id
+hapus reservasi saya,cancel,id
+can i rebook my facial for wednesday,reschedule,en
+Saya mau booking pedikur,book,id
+5 pm works for me?,inform,en
+can we change the time of my booking,reschedule,en
+is the salon open now,faq_hours,en
+balayage with Dion,inform,en
+a hair colour please,inform,en
+please cancel my facial,cancel,en
+a balayage please,inform,en
+please book Mira for my facial,book,en
+sip,affirm,id
+facial with Mira?,inform,en
+with Sasha,inform,en
+saya mau datang lusa jam jam 11 untuk cukur,book,id
+When is my appointment,check_booking,en
+Hai,greet,id
+list my upcoming bookings,check_booking,en
+please cancel my cut and style,cancel,en
+jam 11 aja ya,inform,id
+make an appointment for a hair colour please please,book,en

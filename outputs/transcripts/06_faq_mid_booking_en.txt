@@ -1,0 +1,26 @@
+# 06_faq_mid_booking_en  (PASS)
+
+USER: I need highlights
+BOT:  Do you have a preferred stylist for the Highlights? Mira and Sasha can do it, or say 'anyone'.
+      [state=COLLECT intent=book conf=0.71]
+
+USER: how much are highlights?
+BOT:  Highlights costs $150 and takes about 150 minutes.
+      Back to your booking: Do you have a preferred stylist for the Highlights? Mira and Sasha can do it, or say 'anyone'.
+      [state=COLLECT intent=faq_prices conf=0.92]
+
+USER: Sasha
+BOT:  What day would suit you? You can say things like 'tomorrow' or 'next Friday'.
+      [state=COLLECT intent=inform conf=0.89]
+
+USER: dec 30
+BOT:  What time on Wed 30 Dec? Free start times include 3:30 PM, 4:00 PM, 4:30 PM.
+      [state=COLLECT intent=inform conf=0.94]
+
+USER: 4pm
+BOT:  Please confirm: Highlights with Sasha on Wed 30 Dec at 4:00 PM (150 min, $150). Shall I book it?
+      [state=CONFIRM intent=inform conf=0.97]
+
+USER: yes
+BOT:  You're booked! Highlights with Sasha on Wed 30 Dec at 4:00 PM. Booking ref #142. Reply 'reschedule' or 'cancel' anytime.
+      [state=IDLE intent=affirm conf=0.98]
